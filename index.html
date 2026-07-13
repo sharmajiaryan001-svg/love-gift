@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Our Love Story ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Pacifico&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- Floating Hearts -->
+<div id="hearts"></div>
+
+<!-- Panda -->
+<img src="images/panda.png" class="panda">
+
+<!-- Music Button -->
+<button id="musicBtn">🎵</button>
+
+<!-- Gift Page -->
+
+<section id="giftPage">
+
+    <h1>🐼 Welcome My Kuchupuchu ❤️</h1>
+        🎁 A Special Gift For You ❤️
+    </h1>
+
+    <p class="subtitle">
+        Click the gift to open your surprise...
+    </p>
+
+    <div class="gift-container">
+
+        <div id="gift" onclick="openGift()">
+
+            <div class="gift-lid"></div>
+
+            <div class="gift-box"></div>
+
+            <div class="gift-ribbon-v"></div>
+
+            <div class="gift-ribbon-h"></div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Sparkles -->
+<div id="sparkles"></div>
+
+<!-- Main Website -->
+
+<section id="mainPage">
+
+<header>
+
+<h1>🐼 Welcome My Love ❤️</h1>
+
+<p>
+
+❤️ Happy 3 Years Together My Kuchupuchu ❤️
+
+</p>
+
+</header>
+
+<div class="cards">
+
+<div class="card" onclick="showPage('moviePage')">
+
+🎬
+
+<h2>🎬 Movie Time</h2>
+<p>Our special movie date together ❤️</p>
+</div>
+
+<div class="card" onclick="showPage('memoryPage')">
+
+📸
+
+<h2>Our Memories</h2>
+
+<p>Pictures of our beautiful journey.</p>
+
+</div>
+
+<div class="card" onclick="showPage('letterPage')">
+
+💌
+
+<h2>Love Letter</h2>
+
+<p>A letter from my heart.</p>
+
+</div>
+
+<div class="card" onclick="showPage('quotePage')">
+
+❤️
+
+<h2>Love Quotes</h2>
+
+<p>Random romantic quotes.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Movie -->
+
+<section id="moviePage" class="page">
+
+<button onclick="goHome()">⬅ Back</button>
+
+<h1>🎬 Movie Time ❤️</h1>
+
+<div class="movie-grid">
+
+<div class="movie">
+
+<h2>🎥 Dhamaal 4</h2>
+
+<p><strong>📅 Date:</strong> 14-07-2026</p>
+
+<p><strong>🍿 Time:</strong> 7:30 PM</p>
+
+<p>
+
+Our next movie date together.
+
+Can't wait to watch it with my
+
+<strong>Kuchupuchu ❤️</strong>
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Memory -->
+
+<section id="memoryPage" class="page">
+
+<button onclick="goHome()">⬅ Back</button>
+
+<h1>📸 Our Memories</h1>
+
+<div class="gallery">
+
+<img src="images/memory1.jpg">
+
+<img src="images/memory2.jpg">
+
+<img src="images/memory3.jpg">
+
+<img src="images/memory4.jpg">
+
+</div>
+
+</section>
+
+<!-- Love Letter -->
+
+<section id="letterPage" class="page">
+
+<button onclick="goHome()">⬅ Back</button>
+
+<h1>💌 Love Letter</h1>
+
+<div class="letter">
+
+<p id="letterText">
+
+Dear My Kuchupuchu ❤️
+
+Three amazing years with you have been the best part of my life.
+
+Every smile, every laugh, every memory we created together is precious to me.
+
+Thank you for always being by my side.
+
+I promise to keep loving you, respecting you, and making beautiful memories together.
+
+I can't wait for our Movie Time on 14 July 2026 to watch Dhamaal 4 with you.
+
+Forever Yours,
+
+❤️ Love You Kuchupuchu ❤️
+
+</p>
+
+</div>
+
+</section>
+
+<!-- Quotes -->
+
+<section id="quotePage" class="page">
+
+<button onclick="goHome()">⬅ Back</button>
+
+<h1>❤️ Love Quotes</h1>
+
+<div class="quoteBox">
+
+<p id="quote">
+
+Every love story is beautiful,
+but ours is my favourite.
+
+</p>
+
+<button onclick="changeQuote()">
+
+New Quote ❤️
+
+</button>
+
+</div>
+
+</section>
+
+<script src="script.js"></script>
+<!-- Together Counter -->
+<div id="loveCounter">
+
+❤️ Together For
+
+<h2 id="daysCount">1004 Days</h2>
+
+</div>
+
+<!-- Surprise Button -->
+
+<button id="surpriseBtn" onclick="showSurprise()">
+
+🎁 Secret Surprise
+
+</button>
+
+<!-- Surprise Screen -->
+
+<div id="surpriseScreen">
+
+<div class="surpriseBox">
+
+<h1>I Love You ❤️</h1>
+
+<p>
+
+Thank you for being the most beautiful part of my life.
+
+No matter what happens,
+
+I will always choose you.
+
+Forever.
+
+💖
+
+</p>
+
+<button onclick="closeSurprise()">
+
+Close ❤️
+
+</button>
+
+</div>
+
+</div>
+
+</body>
+
+</html>
